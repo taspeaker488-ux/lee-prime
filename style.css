@@ -1,0 +1,195 @@
+:root{
+--cream:#faf5ef;
+--pink:#e88bc0;
+--purple:#7b3f98;
+--gold:#d4a017;
+--dark:#2d1e2f;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:var(--cream);
+color:var(--dark);
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+header{
+position:fixed;
+width:100%;
+background:white;
+box-shadow:0 5px 20px rgba(0,0,0,.05);
+z-index:1000;
+}
+
+.nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 0;
+}
+
+.logo img{
+height:70px;
+}
+nav a{
+    color:#ff4da6;
+    text-decoration:none;
+    font-size:20px;
+    font-weight:bold;
+}
+body{
+    background:#fff5ee;
+}
+h1,h2{
+    color:#8a2be2;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:var(--dark);
+font-weight:500;
+}
+
+.btn{
+background:linear-gradient(
+45deg,
+var(--pink),
+var(--purple)
+);
+color:white;
+padding:12px 25px;
+border-radius:30px;
+text-decoration:none;
+display:inline-block;
+}
+
+.secondary{
+background:linear-gradient(
+45deg,
+var(--gold),
+var(--pink)
+);
+}
+
+.hero{
+padding:180px 0 100px;
+}
+
+.hero-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.hero h1{
+font-size:60px;
+}
+
+.hero span{
+color:var(--purple);
+}
+
+.hero-card{
+background:white;
+padding:60px;
+border-radius:30px;
+box-shadow:0 20px 40px rgba(0,0,0,.1);
+text-align:center;
+}
+
+section{
+padding:100px 0;
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+font-size:40px;
+}
+
+.service-grid,
+.pricing-grid,
+.review-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+}
+
+.card,
+.price-card,
+.review{
+background:white;
+padding:30px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.card i{
+font-size:40px;
+color:var(--purple);
+margin-bottom:15px;
+}
+
+.featured{
+border:3px solid var(--purple);
+}
+
+.contact form{
+display:flex;
+flex-direction:column;
+gap:15px;
+max-width:600px;
+margin:auto;
+}
+
+input,
+textarea{
+padding:15px;
+border:1px solid #ddd;
+border-radius:10px;
+}
+
+footer{
+background:var(--dark);
+color:white;
+text-align:center;
+padding:40px;
+}
+
+@media(max-width:768px){
+
+.hero-grid,
+.service-grid,
+.pricing-grid,
+.review-grid{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+nav{
+display:none;
+}
+
+}
